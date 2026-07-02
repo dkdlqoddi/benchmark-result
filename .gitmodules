@@ -1,0 +1,6 @@
+[submodule "benchmark-nextjs-fable"]
+	path = benchmark-nextjs-fable
+	url = https://github.com/dkdlqoddi/benchmark-nextjs-fable.git
+[submodule "benchmark-nextjs-opus"]
+	path = benchmark-nextjs-opus
+	url = https://github.com/dkdlqoddi/benchmark-nextjs-opus.git

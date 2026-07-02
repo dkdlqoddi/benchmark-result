@@ -1,0 +1,26 @@
+services:
+  cc-opus:
+    build: ./docker
+    container_name: cc-opus
+    working_dir: /workspace
+    volumes:
+      - ../benchmark-opus:/workspace
+      - opus-claude-home:/home/node/.claude   # 모델별 독립 설정 볼륨
+    deploy:
+      resources:
+        limits: { cpus: "4", memory: 8g }
+
+  cc-fable:
+    build: ./docker            # 동일 이미지
+    container_name: cc-fable
+    working_dir: /workspace
+    volumes:
+      - ../benchmark-fable:/workspace
+      - fable-claude-home:/home/node/.claude
+    deploy:
+      resources:
+        limits: { cpus: "4", memory: 8g }
+
+volumes:
+  opus-claude-home:
+  fable-claude-home:
